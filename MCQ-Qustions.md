@@ -1,4 +1,4 @@
-Welcome to the Selenium wiki!
+1. * # Welcome to the Selenium wiki!
 Q1:# Name the class to customize the Chrome browser.
 DesiredCapabilities
 Q2:How to handle SSL certificates in Chrome browser in Selenium?
