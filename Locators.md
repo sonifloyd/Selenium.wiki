@@ -1,7 +1,9 @@
 **Basic Questions**
 What are locators in Selenium, and why are they important?
+
 Answer: Locators are strategies or methods used to identify web elements (buttons, text fields, links, etc.) on a web page. They are essential because they enable Selenium WebDriver to interact with web elements for automation tasks.
 Can you list the different types of locators supported by Selenium WebDriver?
+
 Answer: The types of locators are:
 id
 name
