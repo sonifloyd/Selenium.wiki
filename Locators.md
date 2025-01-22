@@ -90,4 +90,4 @@ element.sendKeys("test@example.com");
 How would you locate an element that becomes visible only after a specific action?
 Answer: Use WebDriverWait for explicit waits:
 WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("d
+WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("dynamicElement")));1. 
