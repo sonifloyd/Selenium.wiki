@@ -10,7 +10,9 @@ tagName
 linkText
 partialLinkText
 cssSelector
-xpath
+XPath
+
+
 What is the difference between findElement() and findElements() methods in Selenium?
 Answer:
 findElement() returns the first matching web element or throws a NoSuchElementException if not found.
